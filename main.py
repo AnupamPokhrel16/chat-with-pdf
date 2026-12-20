@@ -139,7 +139,7 @@ def main():
                 st.warning("Please upload at least one PDF file first.")
         
         st.divider()
-        st.markdown("###Tips")
+        st.markdown("### Tips")
         st.markdown("""
         - Ask specific questions about your document
         - Request summaries or key points
